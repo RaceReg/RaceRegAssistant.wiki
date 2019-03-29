@@ -14,6 +14,19 @@ The first line in a LIF file contains the information of the event, round and he
 Event Number | Round Number | Heat Number | Event Name | Wind | Wind Units | Template File | ? | ? | Distance (meters) | Start Time (HR:MN:SEC.SEC)
 
 (_Each bar_ '|' _represents a comma_)
+Note: Some items are not currently known and will be updated when possible.
+
+- Event Number: Event number assinged by Meet Management software. Also found in [.evt]() file.
+- Round Number:
+- Heat Number:
+- Event Name:
+- Wind:
+- Wind Units:
+- Template File:
+- ?
+- ?
+- Distance: 
+- Start Time: 
 
 ## Following lines:
 The following lines in the LIF file following the following format (each time entry is seperated by a line).
