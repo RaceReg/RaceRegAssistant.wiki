@@ -28,7 +28,10 @@ etc.
 ### Using FinishLynx, this is the type of file that RunnerCard Track and Filed is expecting:
 
 ```
-
+EventNum,RoundNum,HeatNum,EventName,WindSpeedValue,WindSpeedUnits,,,,Distance,StartTime (Rounded to 4 decimal places)
+Place,0,Lane,LastName,FirstName,Affiliation,Time,,DeltaTime,,,StartTime(Rounded to 3 decimal places),RunnerCardTrackandFieldID,,,DeltaTime,DeltaTime
+Place,0,Lane,LastName,FirstName,Affiliation,Time,,DeltaTime,,,StartTime(Rounded to 3 decimal places),RunnerCardTrackandFieldID,,,DeltaTime,DeltaTime
+etc.
 ```
 
 **Example:**
