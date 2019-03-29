@@ -1,0 +1,2 @@
+# EagleEye to RunnerCard LIF
+This file contains information on RunnerCard LIF file and the conversion that will be required to make EagleEye LIF files work with the expected output for RunnerCard Track and Field.
