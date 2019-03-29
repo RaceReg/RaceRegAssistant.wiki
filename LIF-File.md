@@ -11,7 +11,7 @@ This documentation contains the information to understand and use LIF files. The
 ## Line 1
 The first line in a LIF file contains the information of the event, round and heat in which the timing results are recorded. Below is the format for the first line (obtained from [here](http://www.finishlynx.com/2017/01/file-formats-meet-manager/) and [here](http://www.finishlynx.com/download/finishlynx-documentation/finishlynx-manuals/finishlynx_version_4.pdf)). 
 
-Event Number | Round Number | Heat Number | Event Name | Wind | Wind Units | Template File 
+Event Number | Round Number | Heat Number | Event Name | Wind | Wind Units | Template File | ? | ? | Distance (meters) | Start Time (HR:MN:SEC.SEC)
 
 (_Each bar_ '|' _represents a comma_)
 
