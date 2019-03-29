@@ -44,3 +44,21 @@ etc.
 5,0,2,Payne,Alex,NEWY,12.273,,0.074,,,10:15:43.513,2938,,,0.074,0.074
 6,0,7,Johnson,Howard,NCS,12.561,,0.288,,,10:15:43.513,12651,,,0.288,0.288
 ```
+
+---
+
+This has been the basis of the problem of why I believe RunnerCard Track and Field is _not_ accepting EagleEye LIF files. [RaceRegAssistant](https://github.com/RaceReg/RaceRegAssistant) is going to help with this conversion. In order to understand how we can convert, we also need to look at the [.evt](https://github.com/RaceReg/RaceRegAssistant/wiki/EVT-File) file that RunnerCard Track and Field is generating. Here is the sample of the event/heat for the corresponding to the above example:
+
+**Example:**
+```
+;Boy's 100 meter 1A -- Heat 1 of 3
+7,1,1,"Boy's 100 meter 1A   Heat 1 of 3",,,,,,"100"
+,0,2,"Payne","Alex","NEWY",,,,,,,2938,"",""
+,0,3,"Clark","Kenny","SLC",,,,,,,4381,"",""
+,0,4,"Bird","Joey","NHS",,,,,,,5181,"",""
+,0,5,"Smith","John","MHS",,,,,,,8825,"",""
+,0,6,"Black","Jacob","EHS",,,,,,,9016,"",""
+,0,7,"Johnson","Howard","PIUT",,,,,,,12651,"",""
+```
+
+This is the file that we will be able to get data from to fix/adjust the LIF file orginated from EagleEye to be accepted by RunnerCard Track and Field.
