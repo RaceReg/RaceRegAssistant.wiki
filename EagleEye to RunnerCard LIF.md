@@ -51,7 +51,7 @@ This has been the basis of the problem of why I believe RunnerCard Track and Fie
 
 **Example:**
 ```
-;Boy's 100 meter 1A -- Heat 1 of 3
+;Boy's 100 meter  -- Heat 1 of 3
 7,1,1,"Boy's 100 meter 1A   Heat 1 of 3",,,,,,"100"
 ,0,2,"Payne","Alex","NEWY",,,,,,,2938,"",""
 ,0,3,"Clark","Kenny","SLC",,,,,,,4381,"",""
