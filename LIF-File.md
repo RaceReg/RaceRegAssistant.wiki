@@ -16,7 +16,7 @@ Event Number | Round Number | Heat Number | Event Name | Wind | Wind Units | Tem
 (_Each bar_ '|' _represents a comma_)
 Note: Some items are not currently known and will be updated when possible.
 
-- Event Number: Event number assinged by Meet Management software. Also found in [.evt]() file.
+- Event Number: Event number assinged by Meet Management software. Also found in [.evt](https://github.com/RaceReg/RaceRegAssistant/wiki/EVT-File) file.
 - Round Number:
 - Heat Number:
 - Event Name:
