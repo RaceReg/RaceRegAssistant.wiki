@@ -25,7 +25,7 @@ Note: Some items are not currently known and will be updated when possible.
 - Template File: Unknown. If you know the information, [email us](mailto:contact@racereg.run).
 - ? : Unknown. If you know the information, [email us](mailto:contact@racereg.run).
 - ? : Unknown. If you know the information, [email us](mailto:contact@racereg.run).
-- Distance: Distance of the event (known to be in meters. Please [email us](mailto:contact@racereg.run) if you have more information).
+- Distance: Distance of the event (known to be in meters). Please [email us](mailto:contact@racereg.run) if you have more information.
 - Start Time: Start time of the race. Format (HR:MN:SEC.SEC)
 
 ## Following lines:
@@ -34,3 +34,20 @@ The following lines in the LIF file following the following format (each time en
 Place | ID | Lane | Last Name | First Name | Affiliation | Time | License | Delta Time | ReacTime | Splits | Time Trial Start Time | User 1 | User 2 | User 3
 
 (_Each bar_ '|' _represents a comma_)
+Note: Some items are not currently known and will be updated when possible.
+
+- Place: Place of the participant in finishing the race.
+- ID: ID of the Racer, assigned by Meet Managment software (could be a bib number). Can be found in the [.evt](https://github.com/RaceReg/RaceRegAssistant/wiki/EVT-File) file.
+- Lane: Lane that the participant particiapted in. If on a track, it could be lane on the track. If not on track or a long distance race, it is "imaginary" lane for each participant.
+- Last Name: Last name of participant. Needs to match value from [.evt](https://github.com/RaceReg/RaceRegAssistant/wiki/EVT-File) file.
+- First Name: First name of participant. Needs to match value from [.evt](https://github.com/RaceReg/RaceRegAssistant/wiki/EVT-File) file.
+- Affiliation: Afiiliation of the participant. Needs to match value from [.evt](https://github.com/RaceReg/RaceRegAssistant/wiki/EVT-File) file.
+- Time: Finish time of the participant. Format: (HR:MN:SEC.SEC)
+- License: Type of identification from a licensing authority. Please [email us](mailto:contact@racereg.run) if you have more information.
+- Delta Time: Time difference from last racer to current racer. Racer in first place will have their finish time value here. Format: (HR:MN:SEC.SEC)
+- ReacTime: Reaction time from ReacTime Championship software.
+- Splits: Splits of participant. Please [email us](mailto:contact@racereg.run) if you have more information.
+- Time Trial Start Time:  Unknown. If you know the information, [email us](mailto:contact@racereg.run).
+- User 1:  Unknown. If you know the information, [email us](mailto:contact@racereg.run).
+- User 2:  Unknown. If you know the information, [email us](mailto:contact@racereg.run).
+- User 3:  Unknown. If you know the information, [email us](mailto:contact@racereg.run).
