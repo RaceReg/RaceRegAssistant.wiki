@@ -1,7 +1,7 @@
 # EagleEye to RunnerCard LIF
 This file contains information on RunnerCard LIF file and the conversion that will be required to make EagleEye LIF files work with the expected output for RunnerCard Track and Field.
 
-What EagleEye timing is producing for a LIF file based on the RunnerCard Track and Field produced [.evt](https://github.com/RaceReg/RaceRegAssistant/wiki/EVT-File) file.
+### What EagleEye timing is producing for a LIF file based on the RunnerCard Track and Field produced [.evt](https://github.com/RaceReg/RaceRegAssistant/wiki/EVT-File) file.
 
 
 ```
@@ -23,4 +23,21 @@ etc.
 ,,6,,,,11.684,,
 ,,7,,,,12.193,,
 ,,8,,,,11.837,,
+```
+
+### Using FinishLynx, this is the type of file that RunnerCard Track and Filed is expecting:
+
+```
+
+```
+
+**Example:**
+```
+7,1,1,Boy's 100 meter   Heat 1 of 3,-1.0,M/S,,,,100,10:15:43.5128
+1,0,5,Smith,John,MHS,11.478,,11.478,,,10:15:43.513,8825,,,11.478,11.478
+2,0,4,Bird,Joey,NHS,11.648,,0.170,,,10:15:43.513,5181,,,0.170,0.170
+3,0,3,Clark,Kenny,SLC,11.819,,0.171,,,10:15:43.513,4381,,,0.171,0.171
+4,0,6,Black,Jacob,EHS,12.199,,0.380,,,10:15:43.513,9016,,,0.380,0.380
+5,0,2,Payne,Alex,NEWY,12.273,,0.074,,,10:15:43.513,2938,,,0.074,0.074
+6,0,7,Johnson,Howard,NCS,12.561,,0.288,,,10:15:43.513,12651,,,0.288,0.288
 ```
