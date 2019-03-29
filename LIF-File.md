@@ -25,7 +25,7 @@ Note: Some items are not currently known and will be updated when possible.
 - Template File: Unknown. If you know the information, [email us](mailto:contact@racereg.run).
 - ? : Unknown. If you know the information, [email us](mailto:contact@racereg.run).
 - ? : Unknown. If you know the information, [email us](mailto:contact@racereg.run).
-- Distance: Distance of the event (known to be in meters. Please [email us](mailto:contact@racereg.run) if you have more information.)
+- Distance: Distance of the event (known to be in meters. Please [email us](mailto:contact@racereg.run) if you have more information).
 - Start Time: Start time of the race. Format (HR:MN:SEC.SEC)
 
 ## Following lines:
