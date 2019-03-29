@@ -14,6 +14,7 @@ The first line in a LIF file contains the information of the event, round and he
 Event Number | Round Number | Heat Number | Event Name | Wind | Wind Units | Template File | ? | ? | Distance | Start Time 
 
 (_Each bar_ '|' _represents a comma_)
+
 Note: Some items are not currently known and will be updated when possible.
 
 - Event Number: Event number assigned by Meet Management software. Also found in [.evt](https://github.com/RaceReg/RaceRegAssistant/wiki/EVT-File) file. Each event has a unique ID.
@@ -34,6 +35,7 @@ The following lines in the LIF file following the following format (each time en
 Place | ID | Lane | Last Name | First Name | Affiliation | Time | License | Delta Time | ReacTime | Splits | Time Trial Start Time | User 1 | User 2 | User 3
 
 (_Each bar_ '|' _represents a comma_)
+
 Note: Some items are not currently known and will be updated when possible.
 
 - Place: Place of the participant in finishing the race.
